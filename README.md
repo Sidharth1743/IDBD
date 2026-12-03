@@ -32,6 +32,10 @@ On a drifting target, five of the inputs are relevant and the rest are noise. On
 
 The same tracking task is used to test whether IDBD finds the right step sizes. One long IDBD run records how the step size of a relevant input and an irrelevant input change. A second run freezes the irrelevant step sizes at zero and sweeps one shared step size on the relevant inputs. The error is lowest near the step size IDBD settled on.
 
+# Pending
+
+Next work is aroung using this in deep neural networks. Stay tuned!
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
