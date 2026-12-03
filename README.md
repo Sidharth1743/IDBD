@@ -1,6 +1,6 @@
 # IDBD
 
-Incremental Delta-Bar-Delta (Sutton, 1992) learns a separate step size for each input of a linear unit. The step size is stored as β, with α = exp(β), and each input keeps a trace of its recent weight changes.
+For Continual learning you need a step size learner rather than hand coded. The algorithm should find a better step size(i.e a meta learner). It has been develeoped in Incremental Delta-Bar-Delta (Sutton, 1992) learns a separate step size for each input of a linear unit. The step size is stored as β, with α = exp(β), and each input keeps a trace of its recent weight changes.
 
 ## Run
 
